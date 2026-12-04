@@ -1,38 +1,18 @@
-name: Docs and citation
-
-on:
-  push:
-    paths:
-      - 'README.md'
-      - 'INTERIA_SUITE.md'
-      - 'CITATION.cff'
-      - 'docs/**'
-      - '.github/workflows/docs.yml'
-  pull_request:
-    paths:
-      - 'README.md'
-      - 'INTERIA_SUITE.md'
-      - 'CITATION.cff'
-      - 'docs/**'
-      - '.github/workflows/docs.yml'
-
+name: Docs check
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
-
 jobs:
-  validate:
+  docs-lint:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
-          python-version: "3.11"
-      - name: Validate citation metadata
-        run: |
-          python -m pip install cffconvert==2.0.0
-          cffconvert --validate
-      - name: Validate repository links
-        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
-        with:
-          args: --offline README.md INTERIA_SUITE.md 'docs/**/*.md'
-          fail: true
+          python-version: '3.12'
+      - name: Install citation validator
+        run: python -m pip install cffconvert==2.0.0
+      - name: Validate citation schema
+        run: cffconvert --validate
+      - name: Check local documentation targets
+        run: python scripts/check_doc_links.py
