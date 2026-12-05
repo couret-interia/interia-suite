@@ -99,11 +99,7 @@ Ce dépôt **`interia-suite`** sert de :
 
 Pour **un dépôt scientifique existant** :
 
-1. Installer le moteur qualité :
-
-    ```bash
-    pip install interia-quality
-    ```
+1. Suivez le [guide d’installation](getting_started.md).
 
 2. À la racine du dépôt :
 
@@ -234,11 +230,7 @@ This **`interia-suite`** repository acts as:
 
 For an **existing scientific repo**:
 
-1. Install the quality engine:
-
-    ```bash
-    pip install interia-quality
-    ```
+1. Follow the [installation guide](getting_started.md).
 
 2. At the repo root:
 

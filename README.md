@@ -108,13 +108,11 @@ Une description plus détaillée se trouve dans [`INTERIA_SUITE.md`](./INTERIA_S
 Le manuel complet “comment faire” se trouve dans [`docs/getting_started.md`](./docs/getting_started.md).
 Résumé :
 
-### Mode 1 — Essayez-le via PyPI (`interia-quality`)
+### Mode 1 — Installer InterIA Quality
 
-Pour une évaluation rapide dans un dépôt existant :
+Suivez le [guide d’installation](docs/getting_started.md), puis lancez ces commandes dans votre dépôt.
 
 ```bash
-pip install interia-quality
-
 cd /chemin/vers/votre/repo
 
 # Exécutez les contrôles qualité
@@ -286,13 +284,11 @@ A more detailed description lives in [`INTERIA_SUITE.md`](./INTERIA_SUITE.md), b
 The full “how‑to” is in [`docs/getting_started.md`](./docs/getting_started.md).
 Summary:
 
-### Mode 1 — Try it via PyPI (`interia-quality`)
+### Mode 1 — Install InterIA Quality
 
-For a quick evaluation in an existing repo:
+Follow the [installation guide](docs/getting_started.md), then run these commands in your project.
 
 ```bash
-pip install interia-quality
-
 cd /path/to/your/repo
 
 # Run quality checks

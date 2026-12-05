@@ -37,11 +37,7 @@ Ce mode est idéal pour tester InterIA sur un dépôt existant **sans** modifier
 
 ### 2.1. Installer le moteur qualité
 
-Dans votre environnement virtuel :
-
-```bash
-pip install interia-quality
-````
+Suivez le [guide d’installation](getting_started.md) dans votre environnement virtuel.
 
 Vérifier l’installation :
 
@@ -63,7 +59,7 @@ interia-quality           # alias: interia-quality check
 # Plan de refactor
 interia-quality refactor-plan
 
-# Application des refactors sûrs (docstrings, petites améliorations)
+# Après relecture du plan, ajouter les modèles de docstrings Python
 interia-quality refactor-apply
 ```
 
@@ -234,11 +230,7 @@ This is ideal to try InterIA on an existing repo **without** changing its layout
 
 ### 2.1. Install the quality engine
 
-Inside your virtualenv:
-
-```bash
-pip install interia-quality
-```
+Follow the [installation guide](getting_started.md) in your virtual environment.
 
 Check it works:
 
@@ -260,7 +252,7 @@ interia-quality           # alias: interia-quality check
 # Refactor plan
 interia-quality refactor-plan
 
-# Apply safe refactors (docstring templates, small cleanups)
+# After reviewing the plan, add the Python docstring templates
 interia-quality refactor-apply
 ```
 

@@ -25,8 +25,9 @@ Cette page te prend par la main pour passer de **zéro** à :
 Dans ton virtualenv (recommandé) :
 
 ```bash
-pip install interia-quality
-````
+python -m pip install \
+  "https://github.com/couret-interia/interia-quality/releases/download/v4.0.1/interia_quality-4.0.1-py3-none-any.whl"
+```
 
 Vérification rapide :
 
@@ -75,14 +76,15 @@ Dans le même dépôt :
 
 ```bash
 interia-quality refactor-plan
-interia-quality refactor-apply
 ```
 
 Cela génère :
 
 - `refactor_plan.json` – version machine,
-- `refactor_plan.md` – version humaine,
-- et applique quelques **refactors sûrs** (docstrings, petites hygiènes).
+- `refactor_plan.md` – version humaine.
+
+Après avoir lu le plan, lance `interia-quality refactor-apply` pour ajouter
+les modèles de docstrings Python proposés, puis relis la différence Git.
 
 > Détails dans `docs/quality.md` (section “Refactor plan”).
 
@@ -129,7 +131,8 @@ interia-quality latex-explorer  # latex_explorer.json
 interia-quality bib-galaxy      # bib_galaxy.json
 ```
 
-Ensuite, via le board (ou un simple `python -m http.server 8000`) tu peux ouvrir :
+Lance `interia-quality portal` à la racine du dépôt. Le portail en lecture seule
+sert les pages suivantes sur `http://127.0.0.1:8765/` :
 
 - `interia_quality/board/cosmos_explorer.html`
 - `interia_quality/board/doctor_latex_galaxy.html`
@@ -218,7 +221,8 @@ This page walks you from **zero** to:
 In your virtualenv (recommended):
 
 ```bash
-pip install interia-quality
+python -m pip install \
+  "https://github.com/couret-interia/interia-quality/releases/download/v4.0.1/interia_quality-4.0.1-py3-none-any.whl"
 ```
 
 Quick sanity check:
@@ -268,14 +272,15 @@ Still in the same repo:
 
 ```bash
 interia-quality refactor-plan
-interia-quality refactor-apply
 ```
 
 This generates:
 
 - `refactor_plan.json` – machine‑readable,
-- `refactor_plan.md` – human‑friendly mirror,
-- and applies a few **safe refactors** (docstring stubs, small cleanups).
+- `refactor_plan.md` – human-readable summary.
+
+After reviewing the plan, run `interia-quality refactor-apply` to add the
+proposed Python docstring templates, then review the Git diff.
 
 > Details in `docs/quality.md` (Refactor plan section).
 
@@ -322,7 +327,8 @@ interia-quality latex-explorer  # latex_explorer.json
 interia-quality bib-galaxy      # bib_galaxy.json
 ```
 
-Then, via the board (or a simple `python -m http.server 8000`) you can open:
+Run `interia-quality portal` from the project root. The read-only portal serves
+the following pages at `http://127.0.0.1:8765/`:
 
 - `interia_quality/board/cosmos_explorer.html`
 - `interia_quality/board/doctor_latex_galaxy.html`
