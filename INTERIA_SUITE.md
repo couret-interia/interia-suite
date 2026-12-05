@@ -153,11 +153,7 @@ Deux modes, reflétés dans `docs/getting_started.md` :
 
 Idéal pour tester InterIA **sans modifier la structure** d’un dépôt.
 
-1. Installer le moteur qualité :
-
-    ```bash
-    pip install interia-quality
-    ```
+1. Suivez le [guide d’installation](docs/getting_started.md).
 
 2. À la racine du dépôt :
 
@@ -408,11 +404,7 @@ This mirrors `docs/getting_started.md`.
 
 Ideal when you want to try InterIA **without changing** the repo layout.
 
-1. Install the quality engine:
-
-    ```bash
-    pip install interia-quality
-    ```
+1. Follow the [installation guide](docs/getting_started.md).
 
 2. At the repo root:
 
