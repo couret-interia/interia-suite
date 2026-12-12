@@ -359,3 +359,7 @@ See `LICENSE` in each component repository for details.
 </p>
 
 </details>
+
+## Scientific project proposals
+
+[Engineering support for selected scientific projects](https://www.couretunification.fr/societe-confiance/#ingenierie-scientifique). This page provides a written contact route for questions, reproducible counterexamples and proposals to test software or formalisation methods.
